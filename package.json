@@ -1,0 +1,27 @@
+{
+  "name": "opencode-shell-sandbox",
+  "version": "0.1.0",
+  "description": "Environment whitelist, configurable shell, and an optional bubblewrap sandbox for OpenCode shell commands.",
+  "type": "module",
+  "main": "index.ts",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "files": [
+    "index.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "shell",
+    "sandbox",
+    "bubblewrap",
+    "env"
+  ],
+  "license": "BSD-3-Clause",
+  "dependencies": {
+    "@opencode/plugin": "latest"
+  }
+}
